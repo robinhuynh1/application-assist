@@ -1,4 +1,4 @@
-# AI Application Assistant 🤖
+# AI Application Assistant 
 ### AI-Powered Job Application Assistant
 
 A web application that uses Google's Gemini AI to help job seekers 
@@ -7,7 +7,7 @@ any job description — in seconds.
 
 ---
 
-## 🚀 What It Does
+## What It Does
 
 - Paste any job description
 - Paste your current resume bullets
@@ -16,7 +16,7 @@ any job description — in seconds.
 
 ---
 
-## 🛠️ Built With
+## Built With
 
 - **Python** — core programming language
 - **Streamlit** — web application framework
@@ -24,7 +24,7 @@ any job description — in seconds.
 
 ---
 
-## 💡 How It Works
+## How It Works
 
 1. User inputs a job description and their current resume bullets
 2. Both are sent to Google Gemini 2.5 with a structured prompt
@@ -34,7 +34,7 @@ any job description — in seconds.
 
 ---
 
-## 🔒 Security Note
+## Security Note
 
 To run this project you will need your own Gemini API key.
 Get one free at aistudio.google.com
@@ -42,7 +42,7 @@ Replace YOUR_GEMINI_API_KEY_HERE in main.py with your actual key.
 
 ---
 
-## 🧠 Skills Demonstrated
+## Skills Demonstrated
 
 - Python development
 - AI/LLM API integration
@@ -52,7 +52,7 @@ Replace YOUR_GEMINI_API_KEY_HERE in main.py with your actual key.
 
 ---
 
-## 👤 Author
+## Author
 
 Built by Robin Huynh — Cybersecurity Graduate & AI Enthusiast
 LinkedIn: https://www.linkedin.com/in/robinhuynh1/
